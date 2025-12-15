@@ -1,0 +1,326 @@
+a {
+  color: black !important;
+}
+
+nav {
+  background: white;
+  position: fixed !important;
+  z-index: 99999 !important;
+  top: 0 !important;
+}
+
+nav ul li a:hover {
+  color: rgb(1, 187, 191) !important;
+}
+
+.logo {
+  width: 40%;
+}
+
+.but-style {
+  background-color: rgb(1, 187, 191);
+  color: #ffffff;
+  border-radius: 25px;
+  outline: none;
+  cursor: pointer;
+  position: relative;
+  z-index: 0;
+  border: none;
+}
+
+.but-style::after {
+  content: "";
+  z-index: -1;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  border-radius: 25px;
+}
+
+.but-style::before {
+  content: "";
+  background: linear-gradient(45deg,
+      #ff0000, #ff7300, #fffB00, #48ff00, #00ffd5, #002bff, #ff00c8, #ff0000);
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  background-size: 600%;
+  z-index: -1;
+  width: calc(100% + 4px);
+  height: calc(100% + 4px);
+  filter: blur(8px);
+  animation: glowing 20s linear infinite;
+  transition: opacity .3s ease-in-out;
+  border-radius: 25px;
+  opacity: 0;
+}
+
+@keyframes glowing {
+  0% {
+    background-position: 0 0;
+  }
+
+  50% {
+    background-position: 400% 0;
+  }
+
+  100% {
+    background-position: 0 0;
+  }
+
+}
+
+.but-style:hover::before {
+  opacity: 1;
+
+}
+
+.but-style:active::after {
+  background-color: transparent !important;
+}
+
+.but-style:active {
+  color: #000;
+  font-weight: bold;
+}
+
+/* About */
+
+
+#Home {
+  background-color: #ffffff;
+}
+
+#Home h1 {
+  font-size: 55px !important;
+  font-weight: 900 !important;
+}
+
+#About {
+  background-color: #f2f3f7;
+}
+
+.about-image img {
+  border: 12px solid white;
+  box-shadow: 10px 15px 15px gray;
+  justify-items: center;
+  align-items: center;
+  transform: rotate(-3deg);
+  border-radius: 10px;
+}
+
+.blue {
+  color: rgb(1, 187, 191);
+}
+
+.howard {
+  font-family: "Satisfy", cursive;
+}
+
+/* Tours */
+
+#Tours {
+  background-color: white;
+}
+
+#Tours .blue {
+  font-family: "Satisfy", cursive;
+
+}
+
+#Tours .card {
+  border: none;
+}
+
+#Tours .card:hover {
+  box-shadow: none !important;
+}
+
+
+#Tours .card img:hover {
+  scale: 1.1;
+}
+
+#Tours .card {
+
+  outline: none;
+  cursor: pointer;
+  position: relative;
+  z-index: 0;
+  border: none;
+}
+
+#Tours .card::after {
+  content: "";
+  z-index: -1;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  border-radius: 25px;
+}
+
+#Tours .card::before {
+  content: "";
+  background: linear-gradient(45deg,
+      #ff0000, #ff7300, #fffB00, #48ff00, #00ffd5, #002bff, #ff00c8, #ff0000);
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  background-size: 600%;
+  z-index: -1;
+  width: calc(100% + 4px);
+  height: calc(100% + 4px);
+  filter: blur(8px);
+  animation: glowing 20s linear infinite;
+  transition: opacity .3s ease-in-out;
+  border-radius: 25px;
+  opacity: 0;
+}
+
+@keyframes glowing {
+  0% {
+    background-position: 0 0;
+  }
+
+  50% {
+    background-position: 400% 0;
+  }
+
+  100% {
+    background-position: 0 0;
+  }
+
+}
+
+#Tours .card:hover::before {
+  opacity: 1;
+
+}
+
+#Tours .card:active::after {
+  background-color: transparent !important;
+}
+
+#Tours .card:active {
+  color: #000;
+  font-weight: bold;
+}
+
+/* Destinations */
+
+#Destinations {
+  background-color: #e9f5f3;
+}
+
+.Destinations .blue {
+  font-family: "Satisfy", cursive;
+
+}
+
+.Destinations .card:hover {
+  box-shadow: 0 0 20px rgb(190, 188, 188);
+}
+
+.fa-quote-left {
+  font-size: 60px;
+}
+
+.fa-star {
+  color: goldenrod;
+}
+
+.blue-style {
+  font-family: "Satisfy", cursive;
+  color: rgb(1, 187, 191);
+}
+
+/* Blogs */
+
+.Blogs .card:hover {
+  box-shadow: 0 0 20px rgb(190, 188, 188);
+}
+
+
+/* banner */
+
+.banner {
+  overflow: hidden;
+}
+
+.banner-wrapper {
+  width: max-content;
+  display: flex;
+  align-items: center;
+
+  animation: scroll-left 45s linear infinite;
+}
+
+.banner-wrapper img {
+  max-width: 300px;
+}
+
+@keyframes scroll-left {
+  to {
+    transform: translateX(calc(-50%));
+  }
+}
+
+/* footer */
+footer ul li {
+  list-style: none;
+}
+
+footer ul li a {
+  text-decoration: none;
+}
+
+.footer-logo img {
+  max-width: 150px;
+  margin-left: 45% !important;
+
+}
+
+.footer-links {
+  margin-bottom: 2rem;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  font-weight: 500;
+  color: black;
+  white-space: nowrap;
+}
+
+.footer-links a:hover {
+  color: rgb(1, 187, 191) !important;
+}
+
+.footer-socials {
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.footer-socials a {
+  font-size: 35px;
+  color: black;
+}
+
+.footer-socials a:hover {
+  color: rgb(1, 187, 191) !important;
+}
+
+.footer-bar {
+  padding: 17px;
+  font-size: 17px;
+  font-weight: 500;
+  text-align: center;
+}
